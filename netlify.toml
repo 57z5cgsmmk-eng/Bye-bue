@@ -1,0 +1,7 @@
+# The site is a single self-contained HTML page stored as README.com.
+# No framework or dependencies are needed: the build copies it to
+# dist/index.html so Netlify serves it as the home page with the
+# correct text/html content type.
+[build]
+  command = "mkdir -p dist && cp README.com dist/index.html"
+  publish = "dist"
